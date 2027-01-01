@@ -1,0 +1,130 @@
+
+  #mer-hud[hidden],#mer-hud [hidden]{display:none!important}
+  #mer-hud{pointer-events:none;position:fixed;inset:0;z-index:18;contain:layout style;overflow:hidden}
+  #mer-hud button,#mer-pref button{font:inherit;text-align:inherit;min-width:0;margin:0;box-sizing:border-box;box-shadow:none;transform:none;cursor:pointer;background:none;appearance:none;border:none;padding:0;animation:none;}
+  #mer-hud #mer-needle{position:absolute;line-height:0;left:50%;transform:translateX(-50%);transition:opacity .17s;}
+  #mer-needle canvas{display:block;width:100%;height:auto}
+  #mer-hud .mer-pin{position:absolute;top:0;left:0;display:flex;align-items:center;will-change:transform;white-space:nowrap;gap:6px;color:#fff9e6;background:#09243cef;border:1px solid #ffd77e;border-radius:8px;padding:4px 8px;font:bold 14px/1.25 Arial,sans-serif;box-shadow:0 2px 0 #061e31ab}
+  .mer-pin svg{height:17px;width:20px;flex:none}.mer-pin:after{content:"";position:absolute;left:calc(50% - 5px);bottom:-6px;width:9px;height:9px;background:#09243c;border:solid #ffd77e;border-width:0 1px 1px 0;transform:rotate(45deg)}
+  #mer-hud .mer-pin:nth-child(n+3){border-color:#78edcf;color:#9df3d7}
+  #mer-hud .mer-pin:nth-child(n+3):after{border-color:#78edcf}
+  #mer-pref{color:#faf4dc;width:min(506px,94vw);max-height:90vh;background:#0b2942;border:2px solid #70acb8;border-radius:26px;padding:clamp(15px,3vw,28px);font:16px/1.4 Deck,Arial,sans-serif;box-shadow:0 12px #041b30;box-sizing:border-box;text-align:left;overflow:auto}
+  #mer-pref::backdrop{background:#041525b5}
+  #mer-pref h2{font-size:28px;color:#ffd977;letter-spacing:0;margin:0 0 10px}
+  #mer-pref p{color:#c4e1e7;line-height:1.45;margin:0 0 16px}
+  #mer-pref button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;border-radius:15px;background:#184663;border:1px solid #437891;padding:13px 16px;margin:9px 0;color:#f6f9ed;min-height:52px}
+  #mer-pref button[aria-pressed=true] b{color:#75f3d3}
+  #mer-pref button:last-child{justify-content:center;background:#ffd25e;color:#102843;font-size:20px;font-weight:900;margin:18px 0 0;box-shadow:0 4px #ad6424}
+  #mer-pref button:focus-visible{outline:3px solid #eaf9fe;outline-offset:3px}
+  @media(prefers-reduced-motion:reduce){#mer-needle{transition:none!important}}
+  /* Meridian: deep ink, silk-screened enamel, warm brass. The icons and Deck font
+   are the ones shipped with the wardrobe. */
+#start #port #bar button{background-color:#0e324e;background-image:none;border-color:#97c6ce;box-shadow:inset 0 2px #b7fcff29,0 4px #0a253e}
+#start #port #bar #path{border-color:#f4ce72;color:#ffe8a3}
+#start #port #rail #locker{--base:#076aaf;--shade:#004b8d;--edge:#98edff;--ink:#073359}
+#start #port #rail #lobbyShop{--base:#7441be;--shade:#522588;--edge:#e0baff;--ink:#362261}
+#start #port #rail #legend{--base:#d55720;--shade:#a5361b;--edge:#ffd87b;--ink:#793415}
+#start #port #rail button{
+ background:var(--base);border-radius:1em .54em .94em .54em;
+ box-shadow:0 .19em var(--ink),inset 0 .13em #ffffff26,inset 0 -.39em var(--shade),0 .3em .5em #08293d44;
+ padding-bottom:.25em
+}
+#start #port #rail button:before{
+ content:"";position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:1;
+ background:url(assets/meridian-waves.svg) right center/auto 118% repeat-x;
+ mask-image:none;transform:none;pointer-events:none
+}
+#start #port #rail button .railCopy small{color:#fff7d9;padding:.32em .6em;line-height:1.12;background:#0a173954;text-shadow:0 1px #06203896;border:0;max-width:100%;white-space:normal}
+#start #port #rail .railBadge::after,#start #port #rail .railBadge::before{display:none}
+#start #port #launch #mode{background:#0d304b;border-color:#aaceda;padding:.44em .3em}
+#start #port #launch #lobbyPlay{
+ background:#ffcf43;color:#39260d;border-radius:.43em;border:.056em solid #fff6b1;
+ box-shadow:inset 0 .105em #ffe781,inset 0 -.11em #faa321,0 .12em #a64f15,0 .17em #0e31558c;
+ text-shadow:0 .035em #ffec99;isolation:isolate;overflow:hidden;position:relative
+}
+#start #port #launch #lobbyPlay::before{
+ content:"";display:block;position:absolute;inset:0;z-index:-1;background:url(assets/meridian-waves.svg) center/cover;
+ clip-path:polygon(0 0,28% 0,16% 100%,0 100%,0 0,100% 0,100% 100%,71% 100%,83% 0)
+}
+#start #port #lobbyPlay b{transition:transform .17s}
+#start #port #lobbyPlay:hover b{transform:translateX(.12em)}
+#start #port #launch button:active{transform:translateY(3px) scale(.99)}
+#start #port #lobbyQuests{background:#126eaf}
+#start #port #lobbyDaily{background:#753cad}
+#start #port button#beatHome{background:#113657}
+#start #port button#mer-school{position:absolute;z-index:4;left:49%;top:var(--g);transform:translateX(-50%);
+ display:flex;gap:.6em;justify-content:flex-start;text-align:left;background:#10324af5;color:#fff8da;
+ box-shadow:0 4px #0a2238;border:2px solid #fce5ab;padding:.22em 1em .22em .28em;
+ border-radius:3em;font:clamp(14px,min(1.4vw,2.14vh),26px)/1.1 Deck,Arial}
+#mer-school svg{display:block;width:2.65em;flex:none}
+#mer-school small{display:block;color:#90ecdc;letter-spacing:.045em;font-size:.7em;margin-bottom:.23em}
+#start #port #mer-school:hover{translate:0 -2px}
+#mer-school .mer-dial{transform-origin:32px 32px;transition:transform .45s cubic-bezier(.3,1.65,.55,1)}
+#mer-school:hover .mer-dial{transform:rotate(62deg)}
+@media(max-aspect-ratio:5/4),(max-width:930px){#start #port button#mer-school{display:none}}
+#start #port #modes{background:#092743;border:2px solid #85b7cf;border-radius:24px;padding:min(3.2vh,30px) min(2.5vw,26px);max-height:94dvh;overflow:auto}
+#start #port #modes div button{background:#143956;border:2px solid #59829c;box-shadow:0 4px #061d37;justify-content:start;font:clamp(15px,2.6vh,24px)/1.2 Deck,sans-serif}
+#start #port #modes div button[aria-pressed=true]{background:#1c495f;border:3px solid #ffd764;color:#ffe89e}
+#start #port #modes div button small{color:#cbe6f0;font:600 clamp(13px,1.8vh,18px)/1.38 Arial,sans-serif}
+#start #port #modes i{max-height:36vh}
+#start #port button:focus-visible,#mer-trip :focus-visible,#seasonBook button:focus-visible{outline:3px solid white;outline-offset:4px}
+#start #port #sea::after{display:none}
+#mer-surf{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#mer-pref{margin:auto;overscroll-behavior:contain}
+#mer-pref button b{white-space:nowrap}
+#mer-pref #mer-brief{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+#mer-brief canvas{width:52%;height:auto}
+#mer-brief span{color:#ffda84;font-size:15px}
+#mer-brief small{display:block;margin-top:.24em;color:#b8d9e9}
+#mer-hud .mer-pin span{font:14px Deck,Arial,sans-serif}
+#mer-hud button#mer-needle:after{display:block;content:"N   ·   Сменить цель";color:#f2f8f8;position:absolute;top:100%;left:50%;transform:translateX(-50%);white-space:nowrap;text-align:center;text-shadow:0 1px #041a32;background:#0b2945ce;font:13px/1.2 Deck,sans-serif;border-radius:8px;padding:4px 10px}
+#mer-hud button#mer-needle.manual:after{content:"N   ·   Снять метку"}
+@media(pointer:coarse),(max-height:560px),(max-width:810px){#mer-hud button#mer-needle:after{display:none}}
+#mer-combat{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:30}
+#mer-combat div{position:absolute;top:0;left:0;color:#fff8df;font:clamp(19px,3.2vh,34px) Deck,Arial;white-space:nowrap;letter-spacing:.012em;paint-order:stroke fill;-webkit-text-stroke:4px #051b33;text-shadow:0 3px #071931;will-change:transform,opacity}
+#mer-combat [data-kind=shield]{color:#77e3ff}
+#mer-combat [data-kind=break]{color:#71ffe4}
+#mer-combat [data-kind=out]{color:#ffce57}
+#mm.big{cursor:crosshair;z-index:101!important;border-radius:18px!important;max-width:96vw;max-height:93dvh!important;aspect-ratio:40/27!important;border-color:#ffe09c!important}
+#mm:not(.big){outline:2px solid #102d49;border-color:#ffe5a6}
+#mm.big~#mer-hud,body:has(#mm.big) :is(#pr,#dance,#energyBar,#hint,#compHud,#xh,#equipmentDock,#matchZone,#hp,#stormHud,#boardRide,#strideKeys,#enemyMarkers){visibility:hidden}
+body:has(#mm.big) #equipmentDock *{pointer-events:none!important}
+#atlasMenu:not([hidden]){max-height:21vh;overflow:auto}
+body:has(#atlasMenu:not([hidden])) #mm.big{width:min(95vw,104vh,1080px)!important;top:39%}
+#equipmentDock #inv .sl.on{box-shadow:0 0 0 2px #ffb423,0 3px 0 2px #884019,inset 0 0 0 3px #ffc63c!important}
+#equipmentDock #ammo{font-family:Deck,Arial;font-variant-numeric:tabular-nums}
+#equipmentDock #ammo.mer-low{color:#ffd770}
+#equipmentDock #ammo.mer-out{color:#ff9472}
+#equipmentDock #ammo[data-prompt]:before{content:attr(data-prompt);font:clamp(10px,1.6vh,16px) Deck,Arial;background:#10233fe8;border-radius:.5em;padding:.36em .6em;margin-right:.7em;color:#ffe69e;text-shadow:none;vertical-align:.2em}
+#equipmentDock #inv .sl .mer-mag{display:block;position:absolute;bottom:0;left:0;width:100%;height:4px;pointer-events:none;background:#ffffff38}
+#equipmentDock #inv .sl .mer-mag:after{content:"";display:block;height:100%;transform-origin:left;transform:scaleX(var(--rounds));background:var(--ink,#68f2d9);transition:transform .09s linear}
+#equipmentDock #inv .sl img{pointer-events:none}
+#pr{background:#092745e8!important;border:2px solid #ffe4a2;box-shadow:0 4px #08192e87;border-radius:15px!important;font-family:Deck,Arial}
+#pr #ring{stroke:#ffda78;stroke-linecap:round}
+#mer-trip{margin:auto;box-sizing:border-box;padding:clamp(12px,2vh,22px);width:min(96vw,104vh,880px);max-height:96dvh;overflow:auto;border:2px solid #5290ac;border-radius:24px;color:#fff5dc;background:#0b2942;box-shadow:0 9px #061a2c;font:clamp(14px,2vh,19px) Deck,Arial}
+#mer-trip::backdrop{background:#02152bd4}
+#mer-trip header,#mer-trip footer,#mer-trip .mer-legend{display:flex;justify-content:space-between;align-items:center;gap:.78em}
+#mer-trip header{padding:0 .05em .55em}
+#mer-trip header small{color:#70e3ca;font-size:.72em;letter-spacing:.1em}
+#mer-trip header h2{margin:.08em 0;font:1.55em/1.1 Deck,sans-serif}
+#mer-trip canvas{display:block;width:100%;border-radius:.77em;aspect-ratio:40/27}
+#mer-trip footer{margin-top:.88em}
+#mer-trip button,#seasonBook button.mer-log,#matchResult .result-chart,#lobbyInfo #navPanel{background:#ffd269;color:#102942;cursor:pointer;font:inherit;border:1px solid #fff1b3;border-radius:12px;box-shadow:0 3px #ac6320;padding:.61em .95em;line-height:1.16}
+#mer-trip header button{padding:.22em .5em;font-size:1.4em}
+#mer-trip footer button{width:8.6em}
+#mer-trip input{flex:1;min-width:0;accent-color:#69ecd4;cursor:pointer}
+#mer-trip time{min-width:3.8em;text-align:right}
+#mer-trip .mer-legend{justify-content:start;font-size:.87em;padding-top:.8em;flex-wrap:wrap}
+#mer-trip .mer-legend span::before{content:"";display:inline-block;width:.68em;height:.68em;transform:rotate(45deg);background:#ffcd5c;margin-right:.6em}
+#mer-trip .mer-legend span+span:before{border-radius:50%;background:#ff8b73}
+#mer-trip .mer-legend strong{color:#ffe492;margin-left:auto}
+#matchResult .result-panel{max-height:94dvh;overflow-y:auto;scrollbar-width:thin;padding:12px 5px 20px;box-sizing:border-box}
+#matchResult .result-actions{gap:9px}
+#matchResult .result-actions [hidden]{display:none!important}
+#matchResult .result-actions button{font:clamp(14px,1.9vh,18px) Deck,Arial;padding:.7em .91em}
+#matchResult .result-actions .result-chart{background:#134e65;color:#acfff1;box-shadow:none;border-color:#69dfd8}
+#seasonBook .s2history button.mer-log{font:14px Deck,Arial}
+#start #port #profile:hover #face{transform:rotate(-5deg)}
+@media(max-height:540px){#mer-trip{width:min(94vw,530px)}#mer-trip canvas{width:auto;max-width:100%;max-height:55vh;margin:auto}#mer-trip header small{display:none}#mer-trip header h2{font-size:1.2em}#mer-trip button{font-size:.93em;padding:.43em}#mer-trip .mer-legend{font-size:.76em}#mer-trip footer{margin-top:6px}}
+body.mer-calm :is(#mer-school .mer-dial,#mer-hud,#equipmentDock #inv .sl,#start #port #rail button,#mer-surf,.result-confetti,.result-rays){transition:none!important;animation:none!important}
+body.mer-calm :is(.result-confetti,.result-rays,#mer-surf){display:none!important}

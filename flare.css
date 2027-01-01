@@ -1,0 +1,25 @@
+#matchFeed{position:fixed;right:1vw;top:8vh;z-index:35;pointer-events:none;display:grid;justify-items:end;gap:.26em;font:clamp(11px,1.56vh,23px)/1 Deck,sans-serif;max-width:45vw}
+#matchFeed>div{display:flex;align-items:center;padding:.34em .75em;gap:.7em;background:linear-gradient(105deg,#071831b8,#07182dec);color:#f4f7ff;border-radius:.38em;border-right:3px solid #ff8162;box-shadow:0 2px 5px #06242a38;animation:knockNote 4.6s both}
+#matchFeed .mine{background:#082647ed;outline:2px solid #ffe26b}
+#matchFeed strong{font-weight:400;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;max-width:16vw}
+#matchFeed strong:first-child{color:#66e8ff}#matchFeed strong:last-child{color:#ffae8a}
+#matchFeed img{height:1.78em;border-radius:.32em}#matchFeed span{color:#ffe87f;font-size:.9em}
+@keyframes knockNote{0%{opacity:0;transform:translateX(2em)}6%,87%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-.45em)}}
+#laurels[data-rank="1"]{animation-duration:5.2s}
+#laurels[data-rank="1"] .flourish{z-index:3;top:14%;animation:prizeArc 5.2s both}
+#laurels[data-rank="1"] .flourish svg{width:6.5em;filter:drop-shadow(0 .05em #be5e20) drop-shadow(0 0 .18em #ffde4b);animation:crownSpin 1.05s both}
+#laurels[data-rank="1"] .flourish section{background:linear-gradient(175deg,#40f5fa,#088ff3 49%,#1253ce 50%,#312284);box-shadow:0 .1em #151552;border-top:.04em solid #fff9bd;border-bottom:.045em solid #ffc74e}
+.royalHalo,.goldWave{position:absolute;top:32%;left:50%;width:140vmax;aspect-ratio:1;translate:-50% -50%;pointer-events:none}
+.royalHalo{background:repeating-conic-gradient(#ffe28750 0deg 3deg,#fff0 5deg 14deg);mask-image:radial-gradient(black,transparent 65%);animation:raySweep 5.2s both}
+.goldWave{width:22vh;border:.68vh solid #fff0ac;border-radius:50%;box-shadow:0 0 2vh #ffbf00,inset 0 0 2vh #ffbf00;animation:winPulse 1.12s both}
+.victoryScore{position:absolute;bottom:16%;left:50%;translate:-50%;width:max-content;max-width:90vw;padding:.75em 1.3em;color:#fff1bd;background:#121f4ee6;border:2px solid #ffcf57;border-radius:1em;font:clamp(14px,2.54vh,33px)/1.3 Deck,sans-serif;animation:winStats 3.8s 1.32s both}
+@keyframes winStats{from{opacity:0;transform:translateY(2em)}18%,85%{opacity:1;transform:none}to{opacity:0}}
+@keyframes raySweep{0%{opacity:0;transform:rotate(-35deg)}24%{opacity:1}100%{transform:rotate(40deg);opacity:0}}
+@keyframes winPulse{from{transform:scale(.28);opacity:0}25%{opacity:.84}100%{opacity:0;transform:scale(5)}}
+@keyframes crownSpin{from{transform:translateY(-3em) rotateY(-220deg) scale(.2);opacity:0}65%{transform:translateY(.05em) rotateY(22deg) scale(1.23)}to{transform:none;opacity:1}}
+@keyframes prizeArc{0%{opacity:0;transform:translate(-50%,-15%) scale(.56)}14%,85%{opacity:1;transform:translateX(-50%) rotate(-3deg)}100%{opacity:0;transform:translate(-50%,-24%) scale(1.08)}}
+@media(prefers-reduced-motion:reduce){#laurels[data-rank="1"],#laurels[data-rank="1"] .flourish,#laurels[data-rank="1"] .flourish svg,.victoryScore{animation:none}.royalHalo,.goldWave{display:none}}
+
+#shop #catalog img.forgeIcon{display:block;width:min(84%,18vh);height:auto;max-width:100%;max-height:76%;margin-inline:auto;object-fit:contain;border-radius:14%}
+#shop #model3d img.forgeIcon{width:100%;height:100%;object-fit:contain}
+#equipmentDock #inv .sl img.forgeIcon{border-radius:17%}

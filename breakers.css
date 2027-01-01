@@ -1,0 +1,24 @@
+#pierJump{position:fixed;z-index:33;top:24%;left:max(16px,env(safe-area-inset-left));display:grid;gap:5px;padding:14px 29px 15px 19px;text-align:left;transform:skew(-5deg);color:#fff;border:none;border-left:6px solid #ffdf45;border-radius:4px;background:linear-gradient(116deg,#184682f5,#0a233ff2 75%,#146b88ed);box-shadow:0 5px 0 #0c1d3d55;cursor:pointer}
+#pierJump b{font:italic 1000 clamp(16px,1.65vw,30px)/1 Arial,sans-serif;letter-spacing:-.04em;color:#ffe248}
+#pierJump span{font:800 clamp(12px,1vw,19px)/1.1 Arial,sans-serif}
+#pierJump[hidden],body:has(#start:not(.hide),#shop:not(.hide),#mm.big,#win:not(.hide),#lose:not(.hide)) #pierJump{display:none}
+#pierJump:hover{filter:brightness(1.23)}
+body #equipmentDock #inv .sl{border-radius:5px!important;overflow:visible;transition:translate .12s ease,filter .12s;box-shadow:inset 0 -6px 0 #05103c55,0 3px 6px #08183f55!important}
+body #equipmentDock #inv .sl.on{translate:0 -9px;outline:3px solid white!important;outline-offset:2px;border-color:#42efff!important;box-shadow:inset 0 -6px 0 #34eaff,0 6px 15px #02184688!important}
+body #equipmentDock #inv .sl.on small{background:#fff;color:#082341}
+body #equipmentDock #equipmentName{font-style:italic;letter-spacing:.02em;text-transform:uppercase;text-shadow:0 2px 3px #0a1029;padding:3px 10px 8px;background:linear-gradient(90deg,transparent,#0e214ecf);border-right:4px solid #52efff}
+body #hp .vital{border-radius:2px!important;transform:skew(-9deg);background:#101e42d9;box-shadow:0 0 0 2px #07122970,0 4px 10px #08163350}
+body #hp .vital span{font-family:Arial,sans-serif;font-weight:1000}
+body #hp #hpf{background:linear-gradient(95deg,#31ca72,#b6ff36)!important}
+body #hp .armor .fill{background:linear-gradient(95deg,#1473ff,#35fff9)!important}
+body #pr{color:white!important;background:linear-gradient(100deg,#091e40f5,#0b2043ca)!important;border:0!important;border-left:5px solid var(--pickup,#ffcf37)!important;border-radius:4px!important;box-shadow:0 4px 18px #04103044;padding:6px 16px 6px 8px!important;gap:10px}
+body #prt{font:bold italic clamp(14px,1.2vw,21px)/1.1 Arial,sans-serif!important;text-shadow:0 2px 1px #06102b}
+body #pr #ring{stroke:var(--pickup,#ffe35b)}
+body #mm:not(.big){border:3px solid #f6ffffdd!important;border-radius:8px!important;box-shadow:0 5px 20px #07194666!important}
+#surfBuild{display:block;color:#a7f6ff;letter-spacing:.1em;font:900 11px/1.5 Arial,sans-serif;text-align:center;text-shadow:0 1px 3px #001542}
+@media(max-height:540px),(max-width:720px){#pierJump{top:31%;padding:8px 12px;gap:3px}#pierJump b{font-size:14px}#pierJump span{font-size:11px}body #equipmentDock #inv .sl.on{translate:0 -4px;outline-width:2px!important;outline-offset:0}#surfBuild{font-size:9px}}
+#start #port #launch #surfBuild{background:linear-gradient(105deg,#0a3459,#00667b);display:grid;grid-template-columns:auto 1fr;align-items:center;gap:1px 10px;font:italic 1000 clamp(13px,1.15vw,21px)/1.08 Arial,sans-serif;letter-spacing:-.02em;text-align:left;border:1px solid #64f5ff;border-radius:7px;padding:8px 12px;color:white;cursor:pointer;box-shadow:0 3px 0 #081c41}
+#surfBuild strong{grid-row:span 2;color:#fff24e;font-size:1.35em}
+#surfBuild small{font:700 .76em/1.2 Arial,sans-serif;letter-spacing:0;color:#9ef9ff}
+#start #port #launch #surfBuild:hover{filter:brightness(1.32)}
+@media(max-height:560px){#start #port #launch #surfBuild{padding:5px;font-size:12px}#surfBuild small{display:none}}
